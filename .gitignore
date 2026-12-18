@@ -1,0 +1,17 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# app output (keeps the folder, ignores the saved reviews)
+outputs/*
+!outputs/.gitkeep
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
